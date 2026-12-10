@@ -1,0 +1,3 @@
+Clonada vs referencia A: 0.7875
+Clonada vs grabación real B: 0.7348
+Diferencia: 0.0527
